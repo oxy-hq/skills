@@ -43,6 +43,6 @@ To update: `npx skills update`, `claude plugin update oxy@oxy-hq`, or reinstall
 
 ## Contributing
 
-This repository is generated at `30b14afdd1c1` from `sdk/cli/skills/` in Oxy's product repository, so a
+This repository is generated at `1282a0cd5e77` from `sdk/cli/skills/` in Oxy's product repository, so a
 skill changes in the same pull request as the behaviour it describes. Edits made here are
 overwritten by the next sync — open an issue instead.
