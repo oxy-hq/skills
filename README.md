@@ -31,7 +31,7 @@ To update: `npx skills update`, `claude plugin update oxy@oxy-hq`, or reinstall
 
 | Skill | Use it when |
 | --- | --- |
-| `oxy-agents` | Use when creating, editing, reviewing or debugging an Oxy agent, a `.agentic.yml` file that answers questions from the semantic model by clarifying, specifying, solving (SQL), executing and interpreting. |
+| `oxy-agents` | Use when creating, editing, reviewing or debugging an Oxy agent, a `.agentic.yml` file that answers questions by searching its context, querying the semantic model or SQL, and charting. |
 | `oxy-airway-pipelines` | Use when writing, reviewing, or debugging an Oxy Airway ELT pipeline (`.airway.yml`) — sources, the `kind` values Oxy actually wires, credentials, reset, rewind and retry — or when one misbehaves: "unsupported source… |
 | `oxy-automations` | Use when writing, debugging, or reviewing an Oxy automation (a `.automation.yml` / legacy `.procedure.yml` workflow — tasks, loops, variables, schedules) in a customer workspace, or when an automation *run*… |
 | `oxy-cli` | Use when you need data out of an Oxy deployment — querying a customer's warehouse or semantic layer, reading threads/runs/apps/orgs, checking why an endpoint 4xxs, or reproducing a customer-reported bug against real… |
@@ -45,6 +45,6 @@ To update: `npx skills update`, `claude plugin update oxy@oxy-hq`, or reinstall
 
 ## Contributing
 
-This repository is generated at `5ca300acf385` from `sdk/cli/skills/` in Oxy's product repository, so a
+This repository is generated at `f7b3c7715a8a` from `sdk/cli/skills/` in Oxy's product repository, so a
 skill changes in the same pull request as the behaviour it describes. Edits made here are
 overwritten by the next sync — open an issue instead.
